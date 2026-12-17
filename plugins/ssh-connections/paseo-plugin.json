@@ -1,0 +1,6 @@
+{
+  "id": "ssh-connections",
+  "name": "SSH Connections",
+  "description": "Manage OpenSSH aliases, deploy public keys, and verify SSH access on your Paseo daemon.",
+  "requirements": { "paseo": ">=0.13.2" }
+}
